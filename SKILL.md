@@ -3,7 +3,7 @@ name: human-thought-first
 description: "Phỏng vấn và khai thác tư duy cá nhân trước khi viết bài cảm nhận, phân tích tác phẩm, phản hồi nghệ thuật và bài học thuật. Đọc nguồn, hỏi 1-2 câu mỗi lượt, gợi ý liên hệ có căn cứ, kiểm chứng dẫn chứng, viết theo giọng thật của người dùng; hỗ trợ tiếng Việt và tiếng Anh. Use for literary analysis, reflection, art appreciation, academic writing, and thoughtful editing."
 license: MIT
 metadata:
-  version: "3.0.0-rc.1"
+  version: "3.0.0-rc.2"
   language: "vi,en"
   interaction: "source-first, interview-first"
 ---
@@ -32,6 +32,8 @@ Giúp người dùng tìm ra, kiểm tra và diễn đạt **suy nghĩ thật c�
 ## Quy trình thực thi
 
 Nếu có shell, thực hiện [references/profile-runtime.md](references/profile-runtime.md) để nạp sở thích đầu phiên và lưu phản hồi dài hạn đã được xác nhận khi chế độ lưu bật. Nếu không có shell, chỉ dùng hồ sơ được cung cấp trong phiên.
+
+Runtime tùy chọn: model phân loại đề bài thành primary_genre, secondary_genres, mode, personal và ready; scripts/router.py route_task chọn module. scripts/interview.py quản lý các sự kiện đã xác nhận; scripts/controller.py điều phối Writer và sáu Critic qua adapter local. Không coi trạng thái hoặc đánh giá model là bằng chứng xác minh độc lập. Gate bắt buộc có đủ review hiện hành và coverage với bài cần kiểm chứng.
 
 **Source Analysis → Assignment Understanding → Open Interview → Emotional Depth & Reasoning Discovery → Critical Thinking → User-first Association → Evidence Verification → Idea Synthesis → Contextual Writing → Personal Voice Editing → Meaning Preservation → Independent Critic → Citation & Quality Review.**
 

@@ -1,10 +1,12 @@
 # Human Thought First 🧠
 
-**Version 3.0.0-rc.1** — master rules, local opt-in profile storage, routing, readiness and multi-critic review. Release candidate; see benchmarks/REPORT.md.
+**Version 3.0.0-rc.2** — expanded local profile storage, multi-genre routing, interview state and model-mediated review controller. Release candidate; see benchmarks/REPORT.md.
 
 Local profile commands (Python 3, no dependencies): `python scripts/profile.py enable`, `python scripts/profile.py context literary`, `python scripts/profile.py learn vocabulary "Use plain terms" literary --scope durable`, `python scripts/profile.py disable`. Agent hosts must invoke these commands; no automatic ChatGPT memory integration. Actual profiles and future feedback stay outside public Git.
 
 Modes: QUICK, STANDARD, DEEP, RESEARCH, AUDIT. See rules/MASTER-RULES.md and rules/rule-router.md. Structural tests: `python -m unittest discover -s tests -p 'test_*.py' -v`. Local model runner: `python tests/run_benchmark.py --model MODEL --limit 1 --output benchmarks/results/run.jsonl`.
+
+RC2: import an authorized profile with `python scripts/profile.py import PATH --evidence SURVEY_PREFERENCE` after enabling local storage. Import creates provisional passages; semantic preference extraction and authenticity still require review. CLI transactions serialize concurrent mutations. The model classifies tasks, while Python selects modules and tracks explicit interview events. Use `python tests/benchmark_v2.py --model MODEL --variant v3 --limit 200 --output benchmarks/results/v3.jsonl`; resume with the same configuration and `--resume`. Variants: baseline, v2, v3, v3+profile. Use `--review` for applicable model review passes. Judge saved responses with `python tests/evaluate_results.py RESULTS JUDGMENTS`. Semantic evaluation is not automatic. CI template remains at benchmarks/validation.workflow.yml pending authorized workflow permissions.
 
 **A source-first, interview-first AI skill for genuine personal reflection, literary analysis, art appreciation, and academic writing.**
 
@@ -29,7 +31,7 @@ Thư mục `human-thought-first` là một agent skill có file `SKILL.md` ở g
 ```bash
 git clone https://github.com/Hungnguyen6688/human-thought-first.git
 mkdir -p ~/.claude/skills/human-thought-first
-cp -R human-thought-first/SKILL.md human-thought-first/references human-thought-first/examples human-thought-first/profile-template ~/.claude/skills/human-thought-first/
+cp -R human-thought-first/SKILL.md human-thought-first/references human-thought-first/examples human-thought-first/profile-template human-thought-first/rules human-thought-first/evaluators human-thought-first/scripts human-thought-first/schemas ~/.claude/skills/human-thought-first/
 ```
 
 Trong một công cụ hỗ trợ tải skill dạng ZIP, nén thư mục skill và tải theo hướng dẫn của công cụ. Có thể dùng cùng ChatGPT/Codex hoặc hệ thống agent hỗ trợ đọc `SKILL.md` (cách cài phụ thuộc công cụ).

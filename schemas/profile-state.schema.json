@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "enabled",
+    "preferences"
+  ],
+  "properties": {
+    "enabled": {
+      "type": "boolean"
+    },
+    "preferences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "key",
+          "feedback",
+          "genre",
+          "status",
+          "evidence_type",
+          "consent_scope",
+          "created_at",
+          "supersedes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "key": {
+            "type": "string"
+          },
+          "feedback": {
+            "type": "string"
+          },
+          "genre": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "confirmed",
+              "provisional",
+              "superseded",
+              "rejected"
+            ]
+          },
+          "evidence_type": {
+            "enum": [
+              "EXPLICIT_PREFERENCE",
+              "SURVEY_PREFERENCE",
+              "AUTHENTIC_SAMPLE",
+              "FEEDBACK_DERIVED",
+              "PROVISIONAL_INFERENCE"
+            ]
+          },
+          "consent_scope": {
+            "const": "local durable"
+          },
+          "created_at": {
+            "type": "string"
+          },
+          "supersedes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}
