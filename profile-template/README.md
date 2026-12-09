@@ -1,0 +1,3 @@
+# Private profile template
+
+Keep the actual profile outside this public repository. Supply it to the agent explicitly when needed. Suggested files: PERSONAL-VOICE.md, BUSINESS-VOICE.md, LITERARY-VOICE.md, ACADEMIC-VOICE.md, NEGATIVE-PREFERENCES.md, ADAPTIVE-LEARNING.md, PERSONAL-THINKING.md, STYLE-EVALUATION.md. These may be omitted. For each preference record: exact statement or observation, genre, evidence type, confidence, date if known, explicit consent for persistence. Keep survey results separate from actual writing samples. Never publish personal data by default. No automatic memory is implemented.

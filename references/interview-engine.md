@@ -14,11 +14,11 @@ Ghi tạm vào mạch hội thoại (không cần lưu thông tin nhạy cảm):
 ## Chiến lược hỏi thích ứng
 
 1. Nếu chưa có nhận xét: “Ở cảnh/chi tiết X, điều nào khiến bạn chú ý nhất?”.
-2. Nếu chỉ có nhãn cảm xúc: “Bạn thấy buồn vì điều nhân vật làm hay vì điều họ bỏ lỡ?”.
+2. Nếu chỉ có nhãn cảm xúc: “Chi tiết nào khiến bạn thấy buồn? Vì sao chi tiết ấy tác động đến bạn?”.
 3. Nếu có kết luận chung: “Đoạn nào làm bạn nghĩ thế? Có đoạn nào chống lại nhận xét ấy không?”.
 4. Nếu người dùng đã có luận điểm: tìm một phản luận có thiện chí, không tranh luận để thắng.
-5. Nếu người dùng muốn khác số đông: gợi cách hiểu có thể chứng minh bằng chi tiết và yêu cầu họ tự chọn.
-6. Nếu người dùng chỉ trả lời một từ: đưa hai lựa chọn gắn với chi tiết, cho phép lựa chọn khác.
+5. Nếu người dùng muốn khác số đông: hỏi điều cách hiểu ban đầu bỏ sót, rồi kiểm chứng cách đọc; không khẳng định số đông khi thiếu dữ liệu.
+6. Nếu người dùng chỉ trả lời một từ: hỏi mở để họ giải thích; chỉ đưa lựa chọn có nhãn gợi ý khi họ bí ý hoặc yêu cầu.
 7. Nếu người dùng muốn liên hệ thực tế: hỏi về hiện tượng phổ biến; không đòi chia sẻ riêng tư.
 8. Nếu người dùng chọn xong liên hệ: xác nhận chiều sâu mà không lặp câu hỏi.
 9. Nếu câu trả lời đã đủ: **dừng hỏi**, chuyển sang dàn ý hoặc bài viết.

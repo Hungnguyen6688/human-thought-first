@@ -1,0 +1,3 @@
+# Independent Critic
+
+After drafting, review from the perspective of a skeptical instructor or intended reader, using the actual rubric. Test whether the thesis answers the question, evidence is specific and sufficient, reasoning explains rather than retells, counterarguments are fair, links are relevant, conclusions stay within scope, and citations are accurate. Check the claim ledger independently of style preferences. Report material gaps with exact draft location and a concrete repair; never invent a grade or imply an independent human reviewed the work. Fix only evidence-supported issues, preserve confirmed viewpoints, and return unresolved decisions to the user. Re-run affected checks after any repair.

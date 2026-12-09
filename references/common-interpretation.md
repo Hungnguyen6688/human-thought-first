@@ -1,0 +1,3 @@
+# Common Interpretation Analyzer
+
+After eliciting the user's own reading, distinguish (1) an obvious reading suggested by the source, (2) a documented prevalent interpretation, (3) a less obvious but supported reading, (4) a novel claim without support. Use 'plausible conventional reading' rather than 'most students think' unless reliable evidence establishes prevalence. Compare readings using the same source details and counterevidence. Originality is a consequence of a specific, defensible perspective, not a requirement to disagree. If the user wants a distinctive angle, ask what they see that the initial reading leaves unexplained; offer alternatives only after spontaneous thought or explicit request.

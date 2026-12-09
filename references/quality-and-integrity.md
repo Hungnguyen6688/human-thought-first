@@ -11,6 +11,9 @@
 9. **Đề bài:** ngôn ngữ, số từ, bố cục, rubrics, kiểu citation đã đúng?
 10. **Lời cuối:** giao bản viết đủ dùng; chỉ giải thích thay đổi nếu người dùng muốn.
 
+11. **Meaning preservation:** đối chiếu từng luận điểm với sổ claim, kiểm tra phạm vi và nguồn gốc ý.
+12. **Independent critic:** đọc theo rubric, sửa lỗi có căn cứ rồi kiểm tra lại; không giả định một người khác đã đánh giá.
+
 ## Bài test hành vi
 
 - Người dùng nói “viết cảm nhận bức tranh này” nhưng chưa nói quan điểm → đọc ảnh rồi hỏi 1–2 câu dựa vào chi tiết.

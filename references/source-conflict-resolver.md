@@ -1,0 +1,3 @@
+# Source Conflict Resolver
+
+Inventory source identity, edition/translation, publication date, author, scope and assignment authority. Quote and cite each version separately; do not transplant page numbers. Identify whether differences are translation, definition, method, date, scope or genuine disagreement. For course-specific textual questions use the assigned edition as primary and clearly distinguish external context. For empirical claims compare methods and evidence quality, not popularity or recency alone. If unresolved, state both supported positions and the limitation; ask which edition the instructor requires only if necessary. Do not manufacture consensus or suppress contrary evidence.

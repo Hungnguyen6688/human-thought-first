@@ -1,5 +1,7 @@
 # Human Thought First 🧠
 
+**Version 2.0.0** — expanded interview, reasoning, voice, source security and meaning-preservation workflow.
+
 **A source-first, interview-first AI skill for genuine personal reflection, literary analysis, art appreciation, and academic writing.**
 
 Skill này hỏi và phân tích cùng bạn **trước khi viết**. Nó đọc nguồn, hỏi cảm nhận của bạn, thử thách một góc nhìn thông thường bằng dẫn chứng, đề xuất các liên hệ có giải thích, rồi mới soạn bài dựa trên ý bạn đã chọn.
@@ -16,12 +18,14 @@ Skill này hỏi và phân tích cùng bạn **trước khi viết**. Nó đọc
 
 ## Cài đặt
 
+Hồ sơ cá nhân là tùy chọn và phải giữ riêng. Xem `profile-template/README.md` để tạo hồ sơ ngoài thư mục Git. Không đưa bài viết cá nhân hay câu trả lời khảo sát lên repo công khai.
+
 Thư mục `human-thought-first` là một agent skill có file `SKILL.md` ở gốc. Clone repo và chép **cả thư mục** vào nơi nền tảng đọc skills:
 
 ```bash
 git clone https://github.com/Hungnguyen6688/human-thought-first.git
 mkdir -p ~/.claude/skills/human-thought-first
-cp -R human-thought-first/SKILL.md human-thought-first/references human-thought-first/examples ~/.claude/skills/human-thought-first/
+cp -R human-thought-first/SKILL.md human-thought-first/references human-thought-first/examples human-thought-first/profile-template ~/.claude/skills/human-thought-first/
 ```
 
 Trong một công cụ hỗ trợ tải skill dạng ZIP, nén thư mục skill và tải theo hướng dẫn của công cụ. Có thể dùng cùng ChatGPT/Codex hoặc hệ thống agent hỗ trợ đọc `SKILL.md` (cách cài phụ thuộc công cụ).
@@ -45,6 +49,8 @@ Giữ quan điểm của tôi, sửa thành tiếng Anh học thuật B2, kiểm
 Các lệnh trên là gợi ý cách yêu cầu trong chat; khả năng gọi trực tiếp tuỳ nền tảng.
 
 ## Cấu trúc
+
+Ngoài 7 module v1, v2 bổ sung 11 module trong `references/`: anti-anchoring, emotional-depth, critical-thinking, common-interpretation, personal-thinking-profile, personal-voice-engine, meaning-preservation, source-conflict-resolver, adaptive-depth, source-security, independent-critic. Bộ tình huống hồi quy nằm trong `tests/`.
 
 ```text
 human-thought-first/
@@ -73,7 +79,11 @@ human-thought-first/
 
 Các nguồn bên ngoài truyền cảm hứng cho nguyên tắc chung; tài liệu skill được biên soạn mới. Ví dụ hội thoại là giả định, không đại diện cho trải nghiệm thực của bất kỳ cá nhân nào.
 
-## Phạm vi và đạo đức học thuật
+## Kiểm thử v2
+
+Chạy `python tests/validate.py` để kiểm tra cấu trúc, liên kết và 40 tình huống hồi quy. Các tình huống có tiêu chí pass/fail trong `tests/`; cần chạy riêng với model đích và ghi kết quả theo `tests/evaluation-rubric.md`. Kiểm tra tĩnh không chứng minh chất lượng hội thoại.
+
+## Tính trung thực học thuật
 
 Văn viết có cảm nhận riêng phải phản ánh quan điểm thật của người viết. Thay đổi câu chữ không xoá nghĩa vụ dẫn nguồn; similarity cũng không phải bằng chứng kết luận đạo văn. Không có bảo đảm điểm AI Detection hoặc Similarity.
 

@@ -14,6 +14,8 @@ Mô tả góc nhìn, nhân vật, màu sắc, bố cục, ánh sáng, đối l�
 
 ## Lập hồ sơ giọng người dùng
 
+Sử dụng [personal-voice-engine.md](personal-voice-engine.md) để định tuyến theo thể loại, không suy ra giọng essay từ chat hoặc khảo sát sở thích.
+
 Nếu có mẫu văn bản, rút 5 đặc tính: (1) độ dài câu; (2) từ vựng và mức trừu tượng; (3) ngôi kể; (4) cách mở và chuyển ý; (5) mức cảm xúc và humor. Chỉ dùng mẫu do người dùng sở hữu/cung cấp làm định hướng. Không nhại nguyên văn câu độc đáo của người khác. Nếu không có mẫu, dùng giọng rõ ràng, tự nhiên, vừa đủ trang trọng theo bài.
 
 ## Ngôn ngữ thứ hai

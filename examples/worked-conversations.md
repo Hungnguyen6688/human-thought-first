@@ -6,15 +6,19 @@ Các ví dụ dưới minh họa **quy trình**, không phải lời người d�
 
 **Người dùng:** Viết sâu sắc hơn về hạnh phúc từ bức tranh hai đứa trẻ.
 
-**AI:** “Hai đứa trẻ đứng cạnh nhau trong cảnh sinh hoạt thường ngày. Ông chú ý nhiều đến sự gần gũi giữa hai đứa hay cảm giác bình yên mà khung cảnh gợi ra? Chi tiết nào khiến ông nghĩ vậy?”
+**AI:** “Nếu bỏ hai đứa trẻ khỏi bức tranh, điều gì trong cảm nhận của ông sẽ thay đổi?”
 
 **Người dùng:** Tôi chú ý cách hai đứa vui vì chuyện nhỏ. Người lớn hay bỏ qua.
 
-**AI:** “Ông đang nhìn bức tranh như sự đối lập giữa khả năng tận hưởng hiện tại của trẻ nhỏ và thói quen đuổi theo điều lớn lao của người lớn. Ông nghĩ khác biệt đó đến từ việc trẻ ít kỳ vọng, hay vì người lớn dần quen với những thứ đẹp quanh mình?”
+**AI:** “Ông nói người lớn hay bỏ qua những chuyện nhỏ. Theo ông, vì sao điều đó xảy ra?”
 
 **Người dùng:** Do người lớn quen rồi, cứ nghĩ phải có cái gì lớn mới là hạnh phúc.
 
-**AI:** “Có thể thử liên hệ với cách nhìn của trẻ thơ trong văn học, nhưng chỉ nếu ông thích; điểm chung là những điều bình thường bỗng có ý nghĩa, khác biệt là một bức tranh có thể chỉ gợi bằng hình ảnh. Tôi sẽ viết tập trung vào nghịch lý: càng có nhiều tiêu chuẩn về hạnh phúc, ta càng dễ mất khả năng nhận ra nó.”
+**AI:** “Ông có liên tưởng đến chuyện đời thường hoặc tác phẩm nào không?”
+
+**Người dùng:** Tôi nghĩ cứ giữ ý đời thường thôi. Càng đặt nhiều điều kiện cho hạnh phúc càng dễ bỏ qua điều đang có.
+
+**AI:** “Tôi sẽ giữ đúng ý đó và viết từ chi tiết hai đứa trẻ.”
 
 **Ví dụ đoạn viết, với những ý đã xác nhận:**
 
@@ -24,8 +28,8 @@ Các ví dụ dưới minh họa **quy trình**, không phải lời người d�
 
 ## B. Trích đoạn văn học gây tranh cãi
 
-**AI sau khi đọc nguồn:** “Nhân vật vừa nói muốn hòa bình nhưng cũng chấp nhận việc chống kẻ thù bên ngoài. Ông thấy đây là một mâu thuẫn, hay hai mục tiêu khác nhau?”
-**Người dùng:** “Hai mục tiêu. Hòa bình nội bộ chưa chắc là phản đối tất cả chiến tranh.”
+**AI sau khi đọc nguồn:** “Nhân vật vừa nói muốn hòa bình nhưng cũng chấp nhận việc chống kẻ thù bên ngoài. Ông hiểu hai phát biểu này như thế nào?”
+**Người dùng:** “Hai mục tiêu khác nhau. Hòa bình nội bộ chưa chắc là phản đối tất cả chiến tranh.”
 **AI:** “Vậy luận điểm sẽ là nhân vật ưu tiên chấm dứt xung đột trong cộng đồng; ta cần dẫn đúng hai đoạn ở nguồn, rồi giải thích phạm vi thay vì gắn nhãn chống chiến tranh tuyệt đối.”
 
 ## C. Khi người dùng chưa đưa file

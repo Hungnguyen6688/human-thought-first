@@ -1,0 +1,3 @@
+# Critical Thinking / Reasoning Discovery
+
+Map the user's claim to source evidence, reasoning bridge, assumptions, scope and uncertainty. Ask what makes the evidence support that conclusion, whether another interpretation fits, what evidence would change their mind, or where the argument stops applying. Choose the strongest material objection, not a contrived contrary position. Distinguish factual error, logical gap, unsupported generalization and legitimate disagreement. Present a challenge as a question or labeled alternative, not as the user's belief. Update claims only with evidence and, for personal positions, confirmation. If evidence is missing, qualify or omit the claim. Never convert correlation into causation.

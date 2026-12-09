@@ -3,7 +3,7 @@
 ## Tạo liên hệ có chiều sâu
 
 Bước A: neo bằng một hình ảnh, hành động, mâu thuẫn hoặc bố cục **thật sự có trong nguồn**.
-Bước B: nêu “trục so sánh”: ví dụ hạnh phúc trong đời thường, cái giá của trả thù, cá nhân và cộng đồng, vai trò của im lặng.
+Bước B: hỏi người dùng tự liên tưởng điều gì trước; xác định trục so sánh từ câu trả lời. Nếu họ không có liên tưởng hoặc muốn gợi ý, mới đề xuất các trục khả dĩ.
 Bước C: đưa tối đa 2–3 ứng viên từ các nhóm đời sống, tác phẩm khác, phim, nghệ thuật, tâm lý, triết học, lịch sử, văn hoá.
 Bước D: cho mỗi ứng viên bốn dòng ngắn:
 - **Tương đồng:** cấu trúc nào của hai trường hợp gần nhau?

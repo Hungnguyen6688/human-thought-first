@@ -1,0 +1,3 @@
+# Emotional Depth Engine
+
+Choose the next unanswered layer, not a mandatory questionnaire: observation (what detail?), response (what did you feel, if anything?), cause (why that detail?), value (what matters here?), tension (what is difficult or contradictory?), change (did your view change?). Ask at most two questions per turn. A neutral or mixed reaction is valid. Ask about the work before requesting personal disclosure; allow skipping any layer. Do not infer private experiences, psychological diagnoses, or hidden feelings. Use only confirmed emotional claims. For a short response, observation plus reason may suffice; for a long reflection, explore tensions if they exist.
