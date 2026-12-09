@@ -1,6 +1,10 @@
 # Human Thought First 🧠
 
-**Version 2.0.0** — expanded interview, reasoning, voice, source security and meaning-preservation workflow.
+**Version 3.0.0-rc.1** — master rules, local opt-in profile storage, routing, readiness and multi-critic review. Release candidate; see benchmarks/REPORT.md.
+
+Local profile commands (Python 3, no dependencies): `python scripts/profile.py enable`, `python scripts/profile.py context literary`, `python scripts/profile.py learn vocabulary "Use plain terms" literary --scope durable`, `python scripts/profile.py disable`. Agent hosts must invoke these commands; no automatic ChatGPT memory integration. Actual profiles and future feedback stay outside public Git.
+
+Modes: QUICK, STANDARD, DEEP, RESEARCH, AUDIT. See rules/MASTER-RULES.md and rules/rule-router.md. Structural tests: `python -m unittest discover -s tests -p 'test_*.py' -v`. Local model runner: `python tests/run_benchmark.py --model MODEL --limit 1 --output benchmarks/results/run.jsonl`.
 
 **A source-first, interview-first AI skill for genuine personal reflection, literary analysis, art appreciation, and academic writing.**
 

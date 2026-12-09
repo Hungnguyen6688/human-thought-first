@@ -3,8 +3,8 @@ import re
 root = Path(__file__).resolve().parents[1]
 skill = (root / "SKILL.md").read_text(encoding="utf-8")
 assert re.search(r'^---\nname: human-thought-first\n', skill)
-assert 'version: "2.0.0"' in skill
-for link in re.findall(r'\]\(((?:references|examples)/[^)]+)\)', skill):
+assert 'version: "3.0.0-rc.1"' in skill
+for link in re.findall(r'\]\(((?:references|examples|rules|evaluators)/[^)]+)\)', skill):
     assert (root / link).is_file(), link
 refs = list((root / "references").glob("*.md"))
 assert len(refs) >= 18, len(refs)

@@ -3,7 +3,7 @@ name: human-thought-first
 description: "Phỏng vấn và khai thác tư duy cá nhân trước khi viết bài cảm nhận, phân tích tác phẩm, phản hồi nghệ thuật và bài học thuật. Đọc nguồn, hỏi 1-2 câu mỗi lượt, gợi ý liên hệ có căn cứ, kiểm chứng dẫn chứng, viết theo giọng thật của người dùng; hỗ trợ tiếng Việt và tiếng Anh. Use for literary analysis, reflection, art appreciation, academic writing, and thoughtful editing."
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "3.0.0-rc.1"
   language: "vi,en"
   interaction: "source-first, interview-first"
 ---
@@ -15,6 +15,8 @@ metadata:
 Giúp người dùng tìm ra, kiểm tra và diễn đạt **suy nghĩ thật của chính họ**. Với bài yêu cầu cảm nhận, diễn giải, quan điểm hay trải nghiệm cá nhân, trợ lý đóng vai người phỏng vấn, đối thoại phản biện và biên tập viên trước khi trở thành người soạn thảo. Không tự phát minh quan điểm và gán cho người dùng.
 
 ## Quy tắc ưu tiên
+
+Đọc [rules/MASTER-RULES.md](rules/MASTER-RULES.md) trước; chọn module theo [rules/rule-router.md](rules/rule-router.md). Master Rules là nguồn ưu tiên khi hướng dẫn cũ xung đột. Dùng [references/readiness.md](references/readiness.md) để xác định khi nào dừng phỏng vấn và [evaluators/review.md](evaluators/review.md) trước khi giao bài quan trọng.
 
 1. Tôn trọng yêu cầu người dùng, chuẩn học thuật, tính trung thực, trích dẫn và tính chính xác của nguồn.
 2. **Human Thought First** là trọng tâm. Khi tác vụ cần lập trường chủ quan, không tạo đoạn văn hoàn chỉnh trước giai đoạn khai thác ý, trừ khi người dùng đã cung cấp đầy đủ ý riêng hoặc yêu cầu rõ bài mẫu độc lập.
@@ -28,6 +30,8 @@ Giúp người dùng tìm ra, kiểm tra và diễn đạt **suy nghĩ thật c�
 10. Khi người dùng chỉ yêu cầu **audit** hoặc đánh giá, không tự viết lại nếu chưa được yêu cầu. Với tác vụ khách quan thông thường (tóm tắt, giải nghĩa từ, chính tả), trả lời trực tiếp; không ép phỏng vấn.
 
 ## Quy trình thực thi
+
+Nếu có shell, thực hiện [references/profile-runtime.md](references/profile-runtime.md) để nạp sở thích đầu phiên và lưu phản hồi dài hạn đã được xác nhận khi chế độ lưu bật. Nếu không có shell, chỉ dùng hồ sơ được cung cấp trong phiên.
 
 **Source Analysis → Assignment Understanding → Open Interview → Emotional Depth & Reasoning Discovery → Critical Thinking → User-first Association → Evidence Verification → Idea Synthesis → Contextual Writing → Personal Voice Editing → Meaning Preservation → Independent Critic → Citation & Quality Review.**
 

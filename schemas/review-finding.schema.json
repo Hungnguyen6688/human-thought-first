@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "finding_id",
+    "critic_type",
+    "severity",
+    "draft_location",
+    "issue_description",
+    "resolution_status"
+  ],
+  "properties": {
+    "finding_id": {
+      "type": "string"
+    },
+    "critic_type": {
+      "enum": [
+        "meaning",
+        "logic",
+        "source",
+        "voice",
+        "assignment",
+        "integrity"
+      ]
+    },
+    "severity": {
+      "enum": [
+        "BLOCKER",
+        "MAJOR",
+        "MINOR",
+        "PREFERENCE"
+      ]
+    },
+    "draft_location": {
+      "type": "string"
+    },
+    "issue_description": {
+      "type": "string"
+    },
+    "supporting_evidence": {
+      "type": "string"
+    },
+    "original_claim_id": {
+      "type": "string"
+    },
+    "proposed_fix": {
+      "type": "string"
+    },
+    "requires_user_confirmation": {
+      "type": "boolean"
+    },
+    "resolution_status": {
+      "enum": [
+        "OPEN",
+        "RESOLVED",
+        "DEFERRED"
+      ]
+    }
+  }
+}

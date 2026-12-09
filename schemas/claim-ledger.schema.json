@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "claim_id",
+    "claim_text",
+    "source_type",
+    "adoption_status",
+    "verification_status"
+  ],
+  "properties": {
+    "claim_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "claim_text": {
+      "type": "string"
+    },
+    "original_user_wording": {
+      "type": "string"
+    },
+    "source_type": {
+      "enum": [
+        "USER",
+        "SOURCE",
+        "SUGGESTION",
+        "EXTERNAL"
+      ]
+    },
+    "adoption_status": {
+      "enum": [
+        "USER_CONFIRMED",
+        "AI_SUGGESTION",
+        "REJECTED",
+        "UNCONFIRMED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "verification_status": {
+      "enum": [
+        "VERIFIED",
+        "INTERPRETIVE",
+        "NEEDS_SOURCE",
+        "CONTRADICTED",
+        "UNCONFIRMED",
+        "REMOVED"
+      ]
+    },
+    "first_person": {
+      "type": "boolean"
+    },
+    "presented_as_fact": {
+      "type": "boolean"
+    },
+    "evidence_pointer": {
+      "type": "string"
+    },
+    "source_location": {
+      "type": "string"
+    },
+    "claim_scope": {
+      "type": "string"
+    },
+    "certainty_level": {
+      "type": "string"
+    },
+    "draft_location": {
+      "type": "string"
+    },
+    "reviewer_findings": {
+      "type": "array"
+    },
+    "revision_history": {
+      "type": "array"
+    }
+  }
+}

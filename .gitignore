@@ -4,3 +4,6 @@ private-profile/
 personal-profile/
 private-samples/
 .env
+__pycache__/
+*.pyc
+benchmarks/results/
